@@ -10,9 +10,9 @@ A FamiStudio project contains:
 Songs are made of _Patterns_, which are on one of the five _Channels_ supported by the NES. _Patterns_ contain _Notes_ which are played by an _Instrument_ (DPCM samples do not require an instrument). _Instruments_ may have some of their attributes (pitch, volume, arpeggio) modulated by _Envelopes_. 
 
 Most of the operations are performed with the mouse. In general:
-- The left mouse button _adds_ stuff, double-clicking something edits properties (songs, patterns, instruments, DPCM)
-- The right mouse buttons _removes_ stuff
-- The middle mouse buttons (and wheel) pans and zoom
+- The **left mouse button** _adds_ stuff, double-clicking something edits properties (songs, patterns, instruments, DPCM)
+- The **right mouse button** _removes_ stuff
+- The **middle mouse button** (and wheel) pans and zoom
 
 If you are working on a trackpad, all actions requiring the middle mouse buttons can be done with Alt+Left click. 
 
@@ -43,9 +43,9 @@ Besides the toolbar, space bar is used to play/pause the song. Ctrl-space plays 
 
 ### Changing the looping mode
 There are 3 looping modes:
-- Song: loops the entire song
-- Pattern: loops at the end of the current pattern
-- None: stops at the end of the song
+- **Song**: loops the entire song
+- **Pattern**: loops at the end of the current pattern
+- **None**: stops at the end of the song
 
 ### Exporting to FamiTone2
 Exporting to FamiTone2 works in the same way as the command line tools provided by Shiru (assuming I did not introduce bugs, which I probably have).
@@ -64,10 +64,10 @@ The project explorer displays the list of songs and instruments in the current p
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ProjectExplorer.png|alt=Project explorer]]
 
 Each instrument (except DPCM samples) has 4 buttons :
-- The volume envelope
-- The pitch envelope
-- The arpeggio envelope
-- The duty cycle, four possible settings (only useful for the Square channel).
+- The **volume** envelope
+- The **_pitch_** envelope
+- The **arpeggio** envelope
+- The **duty cycle**, four possible settings (only useful for the Square channel).
 
 If an instrument has no envelope for a particular type, it will appear dimmed.
 
@@ -78,11 +78,11 @@ You can add a song or instrument by pressing the "+" sign, and you can delete a 
 Double-clicking on a song or instrument will allow you to change its name, color and other attributes. Names must be unique.
 
 Some song properties worth mentioning:
-- Speed: How much the timer is increment each frame, values other than 150 might create uneven notes
-- Tempo: How many frames to wait before advancing to the next note (at least when then tempo is 150)
-- Pattern Length: Number of notes in a pattern
-- Bar length: Will draw a thicker line in the piano roll at every bar. Must be a divider of the pattern length. Simply a visual aid, serves no real purpose
-- Song length: The number of patterns in the song
+- **Speed**: How much the timer is increment each frame, values other than 150 might create uneven notes
+- **Tempo**: How many frames to wait before advancing to the next note (at least when then tempo is 150)
+- **Pattern Length**: Number of notes in a pattern
+- **Bar length**: Will draw a thicker line in the piano roll at every bar. Must be a divider of the pattern length. Simply a visual aid, does not affect the audio in any way
+- **Song length**: The number of patterns in the song
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditSong.png|alt=Editing song properties]]
 
