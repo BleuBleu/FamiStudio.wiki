@@ -119,9 +119,13 @@ When one or multiple patterns are selected, dragging them will move them in the 
 Left-clicking on the icon of a channel (Square, triangle, noise, DPCM) will toggle mute. Right-clicking will toggle solo.
 
 ### Force display channel
-Clicking the tiny square icon next to the channel name will force display it in the piano roll. This is useful when harmonizing between multiple channels, or editing drum patterns.
+Clicking the tiny square icon next to the channel name will force display it in the piano roll. 
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ForceDisplayButton.png|alt=Force Display channel]]
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ForceDisplayButton.png|alt=Force display channel]]
+
+This is useful when harmonizing between multiple channels, or editing drum patterns.
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ForceDisplayPianoRoll.png|alt=Force display channel]]
 
 ## Piano Roll
 The piano roll is where you editing the actual notes of the song, the instrument envelopes, as well as some special effects.
