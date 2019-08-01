@@ -71,7 +71,7 @@ Each instrument (except DPCM samples) has 4 buttons :
 
 If an instrument has no envelope for a particular type, it will appear dimmed.
 
-### Adding/remove songs and instruments
+### Adding/removing songs and instruments
 You can add a song or instrument by pressing the "+" sign, and you can delete a song or instrument by right-clicking on it. Deleting an instrument will delete all notes used by that instrument. Note that there always needs to be at least one song in a project.
 
 ### Editing song/instrument attributes
