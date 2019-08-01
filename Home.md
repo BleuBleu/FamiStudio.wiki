@@ -126,7 +126,7 @@ Clicking the tiny square icon next to the channel name will force display it in 
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ForceDisplayButton.png|alt=Force display channel]]
 
-This is useful when harmonizing between multiple channels, or editing drum patterns.
+Channels that are force displayed and are not the current channel will appear dimmed in the piano roll. This is useful when harmonizing between multiple channels, or editing drum patterns.
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ForceDisplayPianoRoll.png|alt=Force display channel]]
 
