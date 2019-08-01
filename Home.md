@@ -37,6 +37,14 @@ The sequencer and piano roll will display the information for the currently sele
 
 The project explorer displays the list of songs and instruments in the current project. 
 
+Each instrument has 4 buttons :
+- The volume envelope
+- The pitch envelope
+- The arpeggio envelope
+- The duty cycle, four possible settings (only useful for the Square channel).
+
+If an instrument has no envelope for a particular type, it will appear dimmed.
+
 ### Adding/remove songs and instruments
 You can add a song or instrument by pressing the "+" sign, and you can delete a song or instrument by right-clicking on it. Deleting an instrument will delete all notes used by that instrument. Note that there always needs to be at least one song in a project.
 
@@ -47,9 +55,10 @@ Double-clicking on a song or instrument will allow you to change its name, color
 Clicking on an instrument name and _dragging_ it over another instrument will allow you to replace all notes of the first instrument by the second. This is useful prior to deleting an instrument.
 
 ### Editing instrument envelopes
+Clicking on an envelope button will start editing it in the piano roll. The duty cycle button will cycle between the 4 possible settings: 12.5%, 25%, 50% and inverted 25% since FamiTone2 does not support duty cycle envelopes. For more info on how to edit or delete envelopes, please refer to the piano roll section. 
 
-
-### Copying instrument envlelopes
+### Copying instrument envelopes
+Clicking on an envelope and dragging it on another instrument will copy that envelope from the first to the second. Note that unlike FamiTracker, envelopes are not explicitly shared between instruments. Identical envelopes will be combined when exporting to FamiTone2, but it is your responsibility to optimize the content and ensure that you limit the number of unique envelopes. 
 
 ## Sequencer
 
