@@ -100,6 +100,9 @@ The sequencer is where you organize the high-level structure of the song: which 
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/Sequencer.png|alt=Sequencer]]
 
+### Seeking
+Clicking in the timeline (header) of the sequencer will move the play position.
+
 ### Selecting/editing patterns
 Clicking a pattern selects it and opens the piano roll for the current channel at the location of the pattern. Double-clicking a pattern allows renaming and changing its color (pattern names need to be unique per channel). 
 
@@ -133,6 +136,9 @@ The piano roll is where you editing the actual notes of the song, the instrument
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/PianoRoll.png|alt=Piano roll]]
 
 You can also use it to preview instrument by clicking on the keyboard. The currently selected instrument (in the project explorer) will play on the currently selected channel (in the sequencer).
+
+### Seeking
+Clicking in the timeline (header) of the piano roll will move the play position.
 
 ### Editing patterns
 Clicking a pattern in the sequencer will scroll the piano roll to its location. Left-clicking in the piano roll will add a note of the currently selected instrument. Right-clicking deletes a note. 
