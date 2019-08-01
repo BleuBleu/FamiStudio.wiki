@@ -26,6 +26,8 @@ The main window has 4 main components:
 - The _Sequencer_ (below the toolbar) is where you schedule your patterns on one of the 5 channels. It gives a high-level view of the song.
 - The _Piano Roll_ (below the sequencer) is where you edit your patterns.
 
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/MainWindow.png|alt=Main window]]
+
 At any given moment there is always:
 - A selected channel, in bold in the sequencer
 - A selected song, in bold in the project explorer song list
@@ -48,6 +50,8 @@ There are 3 looping modes:
 ### Exporting to FamiTone2
 Exporting to FamiTone2 works in the same way as the command line tools provided by Shiru (assuming I did not introduce bugs, which I probably have).
 
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/FT2Export.png|alt=FamiTone2 export dialog]]
+
 Some notes about the filenames when exporting:
 - When exporting songs in _non-seperate_ mode, you can specify the export filename.
 - When exporting songs in _separate_ mode, the export filename is generated according to a pattern specified.
@@ -56,6 +60,8 @@ Some notes about the filenames when exporting:
 ## Project Explorer
 
 The project explorer displays the list of songs and instruments in the current project. 
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ProjectExplorer.png|alt=Project explorer]]
 
 Each instrument (except DPCM samples) has 4 buttons :
 - The volume envelope
@@ -78,6 +84,8 @@ Some song properties worth mentioning:
 - Bar length: Will draw a thicker line in the piano roll at every bar. Must be a divider of the pattern length. Simply a visual aid, serves no real purpose
 - Song length: The number of patterns in the song
 
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditSong.png|alt=Editing song properties]]
+
 ### Replacing an instrument by another
 Clicking on an instrument name and _dragging_ it over another instrument will allow you to replace all notes of the first instrument by the second. This is useful prior to deleting an instrument.
 
@@ -90,8 +98,16 @@ Clicking on an envelope button and dragging it on another instrument will copy t
 ## Sequencer
 The sequencer is where you organize the high-level structure of the song: which patterns play and when they play. The thumbnails of the patterns in the sequencer are by no mean accurate.
 
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/Sequencer.png|alt=Sequencer]]
+
 ### Selecting/editing patterns
-Clicking a pattern selects it and opens the piano roll for the current channel at the location of the pattern. Double-clicking a pattern allows renaming and changing its color (pattern names need to be unique per channel). You can select multiple patterns (in a rectangular grid) by shift-clicking to a second pattern. To un-select everything, simply press Esc. When multiple patterns are selected, only the color can be edited. 
+Clicking a pattern selects it and opens the piano roll for the current channel at the location of the pattern. Double-clicking a pattern allows renaming and changing its color (pattern names need to be unique per channel). 
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditPattern.png|alt=Edit pattern]]
+
+You can select multiple patterns (in a rectangular grid) by shift-clicking to a second pattern. To un-select everything, simply press Esc. When multiple patterns are selected, only the color can be edited. 
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/SquareSelection.png|alt=Square selection]]
 
 ### Adding/removing patterns
 You can add a new pattern by left-clicking on an empty space. Right-clicking deletes. 
@@ -105,8 +121,12 @@ Left-clicking on the icon of a channel (Square, triangle, noise, DPCM) will togg
 ### Force display channel
 Clicking the tiny square icon next to the channel name will force display it in the piano roll. This is useful when harmonizing between multiple channels, or editing drum patterns.
 
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ForceDisplayButton.png|alt=Force Display channel]]
+
 ## Piano Roll
 The piano roll is where you editing the actual notes of the song, the instrument envelopes, as well as some special effects.
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/PianoRoll.png|alt=Piano roll]]
 
 You can also use it to preview instrument by clicking on the keyboard. The currently selected instrument (in the project explorer) will play on the currently selected channel (in the sequencer).
 
@@ -125,12 +145,18 @@ The effect panel can be opened by clicking the little triangle at the top-left o
 
 There also can only be 1 effect for each note. Left-clicking a note that does not currently have an effect will add the currently selected effect. Dragging up and down will change its value. Right-clicking removes the effect.
 
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/Effect.png|alt=Editing effect]]
+
 ### Editing instrument envelopes
 Clicking on an envelope icon in the project explorer will open the envelope of that instrument in the piano roll. The length of the envelope can be changed by left-clicking (and potentially dragging) in the timeline of the piano roll. The loop point of an envelope can be set by right-clicking in the timeline. 
 
 Setting the length of an envelope to zero will disable it.
 
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditEnvelope.png|alt=Editing envelopes]]
+
 ### Editing DPCM samples
 Clicking on the little icon next to the DPCM samples in the project explorer will open the piano roll in DPCM edition mode. 
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditDPCM.png|alt=Editing DPCM samples]]
 
 Clicking anywhere on a note that does not have a DPCM sample associated will prompt you to open a .DMC file. No DMC edition tool is provided, you can use FamiTracker, RJDMC or any other tool. DPCM samples are assumed to have unique names and 2 samples with the same name will be assume to be the same. Double-clicking on an existing sample edits its pitch and toggle loop.
