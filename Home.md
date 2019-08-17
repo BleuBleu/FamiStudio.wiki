@@ -55,6 +55,8 @@ Clicking on the icon save the project, right-clicking is a "save as..." and will
 #### Wave File (*.wav)
 Only a single song can be exported at a time. You can choose the sample rate, it is recommended to stick to 44.1KHz if you want the soung to be exactly as you hear it in FamiStudio. Lower sample rate might lack high frequencies.
 
+When exporting to WAV, the song will simply play once fully, all jump effects will be ignored. 
+
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportWav.png|alt=WAV Export Properties]]
 
 #### Nintendo Sound Format (*.nsf)
