@@ -47,15 +47,44 @@ There are 3 looping modes:
 - **Pattern**: loops at the end of the current pattern
 - **None**: stops at the end of the song
 
-### Exporting to FamiTone2
-Exporting to FamiTone2 works in the same way as the command line tools provided by Shiru (assuming I did not introduce bugs, which I probably have).
+### Saving the project
+Clicking on the icon save the project, right-clicking is a "save as..." and will prompt you for a new filename.
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/FT2Export.png|alt=FamiTone2 export dialog]]
+### Exporting to various formats (WAV, NSF, FamiTracker Text or FamiTone2)
 
-Some notes about the filenames when exporting:
-- When exporting songs in _non-seperate_ mode, you can specify the export filename.
-- When exporting songs in _separate_ mode, the export filename is generated according to a pattern specified.
-- When DPCM samples are used, the .dmc file generated will have the name of the project file (with a .dmc extension). 
+#### Wave File (*.wav)
+Only a single song can be exported at a time. You can choose the sample rate, it is recommended to stick to 44.1KHz if you want the soung to be exactly as you hear it in FamiStudio. Lower sample rate might lack high frequencies.
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportWav.png|alt=WAV Export Properties]]
+
+### Nintendo Sound Format (*.nsf)
+Export to NSF is **very** basic for now. 
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportNsf.png|alt=NSF Export Properties]]
+
+Some limitations worth mentioning:
+- If the song does not use sample, the maximum song size is between 24KB and 28KB.
+- If the song uses samples, the maximum song size is between 8KB and 12KB.
+
+Note that these size are not printed anywhere and are not related to the size of the *.fms file. Best to simply try and see if it works.
+
+### FamiTracker Text (*.txt)
+You can export songs to FamiTracker using their Text Export format. 
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportFamiTracker.png|alt=FamiTracker Export Properties]]
+
+There are some limitations:
+- Pitch envelopes with looping sections will be modified on export so that the looping part sums to zero. This is done to prevent pitch from drifting up/down every time the envelope looks. The reason for this is that FamiTracker's pitch envelopes are relative while FamiStudio's are absolute. 
+- Instruments using **both** pitch and arpeggio envlopes at the same time will not sound correct in FamiTracker. This is due to the vastly different way both applications handles these. FamiTracker re-triggers the pitch envelope at each arpeggio notes (probably the more sensible way), while FamiStudio simply runs both at the same time.
+
+### FamiTone2 Assembly (*.s, *.asm, *.dmc)
+Exporting to FamiTone2 works in the same way as the command line tools provided by Shiru. 
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportFamiTone2.png|alt=FamiTone2 Export Properties]]
+
+When exporting file in seperate files, you can specific a name format template for each song. The {project} and {song} macros are available.
+
+When exporting as a single file (non-seperate), you will be prompt to name the output assembly file. If any of the exported songs uses DPCM samples, a .dmc file of the same name will also be outputted.
 
 ## Project Explorer
 
