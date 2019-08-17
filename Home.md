@@ -1,5 +1,38 @@
 # FamiStudio Wiki
 
+## Table of Content
+- [Concepts](#concepts)
+- [Main Window](#main-window)
+- [Toolbar](#toolbar)
+  - [Playing/pausing the song](#playingpausing-the-song)
+  - [Changing the looping mode](#changing-the-looping-mode)
+  - [Saving the project](#saving-the-project)
+  - [Exporting to various formats (WAV, NSF, FamiTracker Text or FamiTone2)](#exporting-to-various-formats-wav-nsf-famitracker-text-or-famitone2)
+    - [Wave File (*.wav)](#wave-file-wav)
+    - [Nintendo Sound Format (*.nsf)](#nintendo-sound-format-nsf)
+    - [FamiTracker Text (*.txt)](#famitracker-text-txt)
+    - [FamiTone2 Assembly Code (*.s, *.asm, *.dmc)](#famitone2-assembly-code-s-asm-dmc)
+- [Project Explorer](#project-explorer)
+  - [Adding/removing songs and instruments](#addingremoving-songs-and-instruments)
+  - [Editing project attributes](#editing-project-attributes)
+  - [Editing song/instrument attributes](#editing-songinstrument-attributes)
+  - [Replacing an instrument by another](#replacing-an-instrument-by-another)
+  - [Editing envelopes](#editing-envelopes)
+  - [Copying envelopes](#copying-envelopes)
+- [Sequencer](#sequencer)
+  - [Seeking](#seeking)
+  - [Selecting/editing patterns](#selectingediting-patterns)
+  - [Adding/removing patterns](#addingremoving-patterns)
+  - [Moving/copying patterns](#movingcopying-patterns)
+  - [Muting/soloing channels](#mutingsoloing-channels)
+  - [Force display channel](#force-display-channel)
+- [Piano Roll](#piano-roll)
+  - [Seeking](#seeking)
+  - [Editing patterns](#editing-patterns)
+  - [Editing effects](#editing-effects)
+  - [Editing instrument envelopes](#editing-instrument-envelopes)
+  - [Editing DPCM samples](#editing-dpcm-samples)
+
 ## Concepts
 
 A FamiStudio project contains:
