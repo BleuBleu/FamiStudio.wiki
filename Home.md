@@ -57,7 +57,7 @@ Only a single song can be exported at a time. You can choose the sample rate, it
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportWav.png|alt=WAV Export Properties]]
 
-### Nintendo Sound Format (*.nsf)
+#### Nintendo Sound Format (*.nsf)
 Export to NSF is **very** basic for now. 
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportNsf.png|alt=NSF Export Properties]]
@@ -68,7 +68,7 @@ Some limitations worth mentioning:
 
 Note that these size are not printed anywhere and are not related to the size of the *.fms file. Best to simply try and see if it works.
 
-### FamiTracker Text (*.txt)
+#### FamiTracker Text (*.txt)
 You can export songs to FamiTracker using their Text Export format. 
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportFamiTracker.png|alt=FamiTracker Export Properties]]
@@ -77,7 +77,7 @@ There are some limitations:
 - Pitch envelopes with looping sections will be modified on export so that the looping part sums to zero. This is done to prevent pitch from drifting up/down every time the envelope looks. The reason for this is that FamiTracker's pitch envelopes are relative while FamiStudio's are absolute. 
 - Instruments using **both** pitch and arpeggio envlopes at the same time will not sound correct in FamiTracker. This is due to the vastly different way both applications handles these. FamiTracker re-triggers the pitch envelope at each arpeggio notes (probably the more sensible way), while FamiStudio simply runs both at the same time.
 
-### FamiTone2 Assembly (*.s, *.asm, *.dmc)
+#### FamiTone2 Assembly Code (*.s, *.asm, *.dmc)
 Exporting to FamiTone2 works in the same way as the command line tools provided by Shiru. 
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportFamiTone2.png|alt=FamiTone2 Export Properties]]
