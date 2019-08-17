@@ -103,8 +103,13 @@ If an instrument has no envelope for a particular type, it will appear dimmed.
 ### Adding/removing songs and instruments
 You can add a song or instrument by pressing the "+" sign, and you can delete a song or instrument by right-clicking on it. Deleting an instrument will delete all notes used by that instrument. Note that there always needs to be at least one song in a project.
 
+### Editing project attributes
+Double-clicking on project name (first button in the project explorer) will allow you to change its name, author and copyright information. This information are used when exporting to NSF, for example.
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditProject.png|alt=Editing project properties]]
+
 ### Editing song/instrument attributes
-Double-clicking on a song or instrument will allow you to change its name, color and other attributes. Names must be unique.
+Double-clicking on the a song or instrument will allow you to change its name, color and other attributes. Names must be unique.
 
 Some song properties worth mentioning:
 - **Speed**: How much the timer is increment each frame, values other than 150 might create uneven notes
