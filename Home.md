@@ -1,5 +1,7 @@
 # FamiStudio Wiki
 
+# *** THE WIKI IS BEING UPDATE FOR 1.2.0, SOME OF THE INFORMATION MIGHT NOT BE APPLICABLE TO 1.1.0 ***
+
 ## Table of Content
 - [Concepts](#concepts)
 - [Main Window](#main-window)
@@ -68,6 +70,23 @@ At any given moment there is always:
 
 The sequencer and piano roll will display the information for the currently selected song. The piano roll will play notes for the currently selected instrument, and output it on the currently selected channel.
 
+### Keyboard shortcuts
+
+Here is a list of useful keyboard shortcuts:
+- Space: Play/stop the stop 
+  * Ctrl+Space: Plays from beginning of current pattern and switch to pattern loop mode.
+  * Shift+Space: Plays from current position and reverts back to song loop mode and 
+- Home: Seeks back to beginning of the song.
+  * Ctrl+Home: Seeks to beginning of the current pattern.
+- Ctrl+Z: Undo
+- Ctrl+Y: Redo
+- Ctrl+N: New project
+- Ctrl+S: Save
+- Ctrl+E: Export
+- Ctrl+O: Open
+- Delete: Delete selected patterns.
+- Escape: Deselects patterns, stops any sound that is stuck playing.
+
 ## Toolbar
 The main toolbar contains your usual stuff: file operation, undo/redo, timecode and play control.
 
@@ -121,6 +140,29 @@ When exporting file in seperate files, you can specific a name format template f
 
 When exporting as a single file (non-seperate), you will be prompt to name the output assembly file. If any of the exported songs uses DPCM samples, a .dmc file of the same name will also be outputted.
 
+### Configuration dialog
+
+Clicking the gear icon opens the configuration dialog. This dialog is fairly new and has very few settings at the moment.
+
+#### User Interface Configuration
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ConfigUI.png|alt=User Interface Configuration]]
+
+- Scaling: By default, FamiStudio will use the scaling of your primary monitor on Windows (100%, 150% and 200% are support) and on macOS it will choose between 100% or 200% depending on if you have a retina display or not. This behavior can be overriden by a scaling of your choosing. This requires restarting the app.
+- Check for updates: At startup FamiStudio checks for new version online. This can be disabled.
+
+#### Sound Configuration
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ConfigSound.png|alt=Sound Configuration]]
+
+- Stop Instrument After: When instruments have release notes, there is no way for FamiStudio to know when to stop the notes. This allows stopping any sound after a specified number of seconds. This only applies to MIDI or when previewing instruments on the piano roll and has no impact on the actual song.
+
+#### MIDI Configuration
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ConfigSound.png|alt=MIDI Configuration]]
+
+- Device: Allows choosing the MIDI device to use for previewing instruments.
+
 ## Project Explorer
 
 The project explorer displays the list of songs and instruments in the current project. 
@@ -163,6 +205,9 @@ Clicking on an envelope button will start editing it in the piano roll. The duty
 
 ### Copying envelopes
 Clicking on an envelope button and dragging it on another instrument will copy that envelope from the first to the second. Note that unlike FamiTracker, envelopes are not explicitly shared between instruments. Identical envelopes will be combined when exporting to FamiTone2, but it is your responsibility to optimize the content and ensure that you limit the number of unique envelopes. 
+
+### Deleting envelopes
+Right-clicking on the icon of an envelope deletes it.
 
 ## Sequencer
 The sequencer is where you organize the high-level structure of the song: which patterns play and when they play. The thumbnails of the patterns in the sequencer are by no mean accurate.
@@ -212,30 +257,44 @@ Clicking in the timeline (header) of the piano roll will move the play position.
 ### Editing patterns
 Clicking a pattern in the sequencer will scroll the piano roll to its location. Left-clicking in the piano roll will add a note of the currently selected instrument. Right-clicking deletes a note. 
 
-Using Ctrl+click will add a stop note. Stops notes are displayed as little triangles. Although they are displayed next to the note preceding them, they actually have no pitch or instrument, they simply stop the sound.
+Using Ctrl+click will add a stop note. Stops notes are displayed as little triangles. Although they are displayed next to the note preceding them, they actually have no pitch or instrument, they simply stop the sound. Stop notes are important because on the NES, a note will play indefinitely unless you tell it to stop.
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/StopNote.png|alt=Stop Note]]
+
+Using Shift+click will add a release notes. Release notes are shown as making the note thinner and triggers the envelope to jump to the release point. Release envelopes are useful to nicely fade out a note when its release, while preserving other effects like vibrato. There is no point to adding a release note to an instrument that does not have a release envelope.
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ReleaseNote.png|alt=Release Note]]
 
 Hovering the mouse in the piano roll will display the location and note in the toolbar. Hovering over a note will display which instrument it uses.
 
-### Editing effects
-The effect panel can be opened by clicking the little triangle at the top-left of the piano roll. FamiTone2 only supports 3 effects:
+### Editing volume tracks & effects
+The effect panel can be opened by clicking the little triangle at the top-left of the piano roll. Right now, only a handful of effects are supported:
+- **Volume**: Each channel can have a volume track.
 - **Jump**: Jumps back to a previous pattern in the song. The effect value is the pattern index to jump to
 - **Skip**: Skips to the next pattern, at the note specified by the effect value
 - **Speed**: Changes the speed of the song
 
-There also can only be 1 effect for each note. Left-clicking a note that does not currently have an effect will add the currently selected effect. Dragging up and down will change its value. Right-clicking removes the effect.
+The volume tracks dictates how loud the current channel should play. This volume is combined with volume envelope by multiplication (50% volume track x 50% envelope volume = 25% total volume). It is much more efficient to use volume envelopes wherever possible and only use volume tracks to control the global volume of the song.
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/VolumeTrack.png|alt=Editing volume track]]
+
+Besides the volume, there also can only be 1 effect for each note. Left-clicking a note that does not currently have an effect will add the currently selected effect. Dragging up and down will change its value. Right-clicking removes the effect.
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/Effect.png|alt=Editing effect]]
 
 ### Editing instrument envelopes
-Clicking on an envelope icon in the project explorer will open the envelope of that instrument in the piano roll. The length of the envelope can be changed by left-clicking (and potentially dragging) in the timeline of the piano roll. The loop point of an envelope can be set by right-clicking in the timeline. 
-
+Clicking on an envelope icon in the project explorer will open the envelope of that instrument in the piano roll. The length of the envelope can be changed by left-clicking (and potentially dragging) in the timeline of the piano roll. 
 Setting the length of an envelope to zero will disable it.
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditEnvelope.png|alt=Editing envelopes]]
+
+The loop point of an envelope can be set by right-clicking in the timeline. Volume tracks are also allowed to have release envelopes. Release envelopes are played when a release note is encountered and terminates the loop by jumping to the release point. This is useful for fading out notes smoothly. The release point is set by right-dragging from the rightmost side of the envelope.
+
+[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditEnvelopeRelease.png|alt=Envelope with release]]
 
 ### Editing DPCM samples
 Clicking on the little icon next to the DPCM samples in the project explorer will open the piano roll in DPCM edition mode. 
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditDPCM.png|alt=Editing DPCM samples]]
 
-Clicking anywhere on a note that does not have a DPCM sample associated will prompt you to open a .DMC file. No DMC edition tool is provided, you can use FamiTracker, RJDMC or any other tool. DPCM samples are assumed to have unique names and 2 samples with the same name will be assume to be the same. Double-clicking on an existing sample edits its pitch and toggle loop.
+Clicking anywhere on a note that does not have a DPCM sample associated will prompt you to open a .DMC file. No DMC edition tool is provided, you can use FamiTracker, RJDMC or any other tool. DPCM samples are assumed to have unique names and 2 samples with the same name will be assume to be the same. Double-clicking on an existing sample edits its pitch and toggle loop. Note that only notes between C1 and D6 are allowed to have DPCM samples.
