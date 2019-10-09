@@ -1,6 +1,6 @@
 # FamiStudio Wiki
 
-# *** THE WIKI IS BEING UPDATE FOR 1.2.0, SOME OF THE INFORMATION MIGHT NOT BE APPLICABLE TO 1.1.0 ***
+## *** THE WIKI IS BEING UPDATE FOR 1.2.0, SOME OF THE INFORMATION MIGHT NOT BE APPLICABLE TO 1.1.0 ***
 
 ## Table of Content
 - [Concepts](#concepts)
@@ -73,19 +73,19 @@ The sequencer and piano roll will display the information for the currently sele
 ### Keyboard shortcuts
 
 Here is a list of useful keyboard shortcuts:
-- Space: Play/stop the stop 
-  * Ctrl+Space: Plays from beginning of current pattern and switch to pattern loop mode.
-  * Shift+Space: Plays from current position and reverts back to song loop mode and 
-- Home: Seeks back to beginning of the song.
-  * Ctrl+Home: Seeks to beginning of the current pattern.
-- Ctrl+Z: Undo
-- Ctrl+Y: Redo
-- Ctrl+N: New project
-- Ctrl+S: Save
-- Ctrl+E: Export
-- Ctrl+O: Open
-- Delete: Delete selected patterns.
-- Escape: Deselects patterns, stops any sound that is stuck playing.
+- **Space**: Play/stop the stop 
+  * **Ctrl+Space**: Plays from beginning of current pattern and switch to pattern loop mode.
+  * **Shift+Space**: Plays from current position and reverts back to song loop mode and 
+- **Home**: Seeks back to beginning of the song.
+  * **Ctrl+Home**: Seeks to beginning of the current pattern.
+- **Ctrl+Z**: Undo
+- **Ctrl+Y**: Redo
+- **Ctrl+N**: New project
+- **Ctrl+S**: Save
+- **Ctrl+E**: Export
+- **Ctrl+O**: Open
+- **Delete**: Delete selected patterns.
+- **Escape**: Deselects patterns, stops any sound that is stuck playing.
 
 ## Toolbar
 The main toolbar contains your usual stuff: file operation, undo/redo, timecode and play control.
@@ -148,20 +148,20 @@ Clicking the gear icon opens the configuration dialog. This dialog is fairly new
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ConfigUI.png|alt=User Interface Configuration]]
 
-- Scaling: By default, FamiStudio will use the scaling of your primary monitor on Windows (100%, 150% and 200% are support) and on macOS it will choose between 100% or 200% depending on if you have a retina display or not. This behavior can be overriden by a scaling of your choosing. This requires restarting the app.
-- Check for updates: At startup FamiStudio checks for new version online. This can be disabled.
+- **Scaling**: By default, FamiStudio will use the scaling of your primary monitor on Windows (100%, 150% and 200% are support) and on macOS it will choose between 100% or 200% depending on if you have a retina display or not. This behavior can be overriden by a scaling of your choosing. This requires restarting the app.
+- **Check for updates**: At startup FamiStudio checks for new version online. This can be disabled.
 
 #### Sound Configuration
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ConfigSound.png|alt=Sound Configuration]]
 
-- Stop Instrument After: When instruments have release notes, there is no way for FamiStudio to know when to stop the notes. This allows stopping any sound after a specified number of seconds. This only applies to MIDI or when previewing instruments on the piano roll and has no impact on the actual song.
+- **Stop Instrument After**: When instruments have release notes, there is no way for FamiStudio to know when to stop the notes. This allows stopping any sound after a specified number of seconds. This only applies to MIDI or when previewing instruments on the piano roll and has no impact on the actual song.
 
 #### MIDI Configuration
 
 [[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ConfigSound.png|alt=MIDI Configuration]]
 
-- Device: Allows choosing the MIDI device to use for previewing instruments.
+- **Device**: Allows choosing the MIDI device to use for previewing instruments.
 
 ## Project Explorer
 
