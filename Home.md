@@ -1,7 +1,5 @@
 # FamiStudio Wiki
 
-## *** THE WIKI IS BEING UPDATED FOR 1.2.0, SOME OF THE INFORMATION MIGHT NOT BE APPLICABLE TO 1.1.0 ***
-
 ## Table of Content
 - [Concepts](#concepts)
 - [Main Window](#main-window)
