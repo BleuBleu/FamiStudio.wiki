@@ -121,7 +121,7 @@ Export to NSF is **very** basic for now.
 
 Some limitations worth mentioning:
 - If the song does not use sample, the maximum song size is between 24KB and 28KB.
-- If the song uses samples, the maximum song size is between 8KB and 12KB.
+- If the song uses samples, the maximum song size is between 8KB and 24KB depending on the size of the samples.
 
 Note that these size are not printed anywhere and are not related to the size of the *.fms file. Best to simply try and see if it works.
 
