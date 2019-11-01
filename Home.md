@@ -64,7 +64,7 @@ The main window has 4 main components:
 - The _Sequencer_ (below the toolbar) is where you schedule your patterns on one of the 5 channels. It gives a high-level view of the song.
 - The _Piano Roll_ (below the sequencer) is where you edit your patterns.
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/MainWindow.png|alt=Main window]]
+![Main window](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/MainWindow.png)
 
 At any given moment there is always:
 - A selected channel, in bold in the sequencer
@@ -112,12 +112,12 @@ Only a single song can be exported at a time. You can choose the sample rate, it
 
 When exporting to WAV, the song will simply play once fully, all jump effects will be ignored. 
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportWav.png|alt=WAV Export Properties]]
+![WAV Export Properties](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportWav.png)
 
 #### Nintendo Sound Format (*.nsf)
 Export to NSF is **very** basic for now. 
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportNsf.png|alt=NSF Export Properties]]
+![NSF Export Properties](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportNsf.png)
 
 Some limitations worth mentioning:
 - If the song does not use sample, the maximum song size is between 24KB and 28KB.
@@ -128,7 +128,7 @@ Note that these size are not printed anywhere and are not related to the size of
 #### FamiTracker Text (*.txt)
 You can export songs to FamiTracker using their Text Export format. 
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportFamiTracker.png|alt=FamiTracker Export Properties]]
+![FamiTracker Export Properties](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportFamiTracker.png)
 
 There are some limitations:
 - Pitch envelopes with looping sections will be modified on export so that the looping part sums to zero. This is done to prevent pitch from drifting up/down every time the envelope looks. The reason for this is that FamiTracker's pitch envelopes are relative while FamiStudio's are absolute. 
@@ -137,7 +137,7 @@ There are some limitations:
 #### FamiTone2 Assembly Code (*.s, *.asm, *.dmc)
 Exporting to FamiTone2 works in the same way as the command line tools provided by Shiru. 
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportFamiTone2.png|alt=FamiTone2 Export Properties]]
+![FamiTone2 Export Properties](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ExportFamiTone2.png)
 
 When exporting file in seperate files, you can specific a name format template for each song. The {project} and {song} macros are available.
 
@@ -149,20 +149,20 @@ Clicking the gear icon opens the configuration dialog. This dialog is fairly new
 
 #### User Interface Configuration
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ConfigUI.png|alt=User Interface Configuration]]
+![User Interface Configuration](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ConfigUI.png)
 
 - **Scaling**: By default, FamiStudio will use the scaling of your primary monitor on Windows (100%, 150% and 200% are support) and on macOS it will choose between 100% or 200% depending on if you have a retina display or not. This behavior can be overriden by a scaling of your choosing. This requires restarting the app.
 - **Check for updates**: At startup FamiStudio checks for new version online. This can be disabled.
 
 #### Sound Configuration
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ConfigSound.png|alt=Sound Configuration]]
+![Sound Configuration](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ConfigSound.png)
 
 - **Stop Instrument After**: When instruments have release notes, there is no way for FamiStudio to know when to stop the notes. This allows stopping any sound after a specified number of seconds. This only applies to MIDI or when previewing instruments on the piano roll and has no impact on the actual song.
 
 #### MIDI Configuration
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ConfigSound.png|alt=MIDI Configuration]]
+![MIDI Configuration](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ConfigSound.png)
 
 - **Device**: Allows choosing the MIDI device to use for previewing instruments.
 
@@ -170,7 +170,7 @@ Clicking the gear icon opens the configuration dialog. This dialog is fairly new
 
 The project explorer displays the list of songs and instruments in the current project. 
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ProjectExplorer.png|alt=Project explorer]]
+![Project explorer](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ProjectExplorer.png)
 
 Each instrument (except DPCM samples) has 4 buttons :
 - The **volume** envelope
@@ -186,7 +186,7 @@ You can add a song or instrument by pressing the "+" sign, and you can delete a 
 ### Editing project attributes
 Double-clicking on project name (first button in the project explorer) will allow you to change its name, author and copyright information. This information are used when exporting to NSF, for example.
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditProject.png|alt=Editing project properties]]
+![Editing project properties](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditProject.png)
 
 ### Editing song/instrument attributes
 Double-clicking on the a song or instrument will allow you to change its name, color and other attributes. Names must be unique.
@@ -198,7 +198,7 @@ Some song properties worth mentioning:
 - **Bar length**: Will draw a thicker line in the piano roll at every bar. Must be a divider of the pattern length. Simply a visual aid, does not affect the audio in any way
 - **Song length**: The number of patterns in the song
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditSong.png|alt=Editing song properties]]
+![Editing song properties](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditSong.png)
 
 ### Replacing an instrument by another
 Clicking on an instrument name and _dragging_ it over another instrument will allow you to replace all notes of the first instrument by the second. This is useful prior to deleting an instrument.
@@ -215,7 +215,7 @@ Right-clicking on the icon of an envelope deletes it.
 ## Sequencer
 The sequencer is where you organize the high-level structure of the song: which patterns play and when they play. The thumbnails of the patterns in the sequencer are by no mean accurate.
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/Sequencer.png|alt=Sequencer]]
+![Sequencer](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/Sequencer.png)
 
 ### Seeking
 Clicking in the timeline (header) of the sequencer will move the play position.
@@ -223,11 +223,11 @@ Clicking in the timeline (header) of the sequencer will move the play position.
 ### Selecting/editing patterns
 Clicking a pattern selects it and opens the piano roll for the current channel at the location of the pattern. Double-clicking a pattern allows renaming and changing its color (pattern names need to be unique per channel). 
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditPattern.png|alt=Edit pattern]]
+![Edit pattern](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditPattern.png)
 
 You can select multiple patterns (in a rectangular grid) by shift-clicking to a second pattern. To un-select everything, simply press Esc. When multiple patterns are selected, only the color can be edited. 
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/SquareSelection.png|alt=Square selection]]
+![Square selection](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/SquareSelection.png)
 
 ### Adding/removing patterns
 You can add a new pattern by left-clicking on an empty space. Right-clicking deletes. 
@@ -241,16 +241,16 @@ Left-clicking on the icon of a channel (Square, triangle, noise, DPCM) will togg
 ### Force display channel
 Clicking the tiny square icon next to the channel name will force display it in the piano roll. 
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ForceDisplayButton.png|alt=Force display channel]]
+![Force display channel](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ForceDisplayButton.png)
 
 Channels that are force displayed and are not the current channel will appear dimmed in the piano roll. This is useful when harmonizing between multiple channels, or editing drum patterns.
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ForceDisplayPianoRoll.png|alt=Force display channel]]
+![Force display piano roll](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ForceDisplayPianoRoll.png)
 
 ## Piano Roll
 The piano roll is where you editing the actual notes of the song, the instrument envelopes, as well as some special effects.
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/PianoRoll.png|alt=Piano roll]]
+![Piano roll](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/PianoRoll.png)
 
 You can also use it to preview instrument by clicking on the keyboard. The currently selected instrument (in the project explorer) will play on the currently selected channel (in the sequencer).
 
@@ -262,11 +262,11 @@ Clicking a pattern in the sequencer will scroll the piano roll to its location. 
 
 Using Ctrl+click will add a stop note. Stops notes are displayed as little triangles. Although they are displayed next to the note preceding them, they actually have no pitch or instrument, they simply stop the sound. Stop notes are important because on the NES, a note will play indefinitely unless you tell it to stop.
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/StopNote.png|alt=Stop Note]]
+![Stop Note](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/StopNote.png)
 
 Using Shift+click will add a release notes. Release notes are shown as making the note thinner and triggers the envelope to jump to the release point. Release envelopes are useful to nicely fade out a note when its release, while preserving other effects like vibrato. There is no point to adding a release note to an instrument that does not have a release envelope.
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ReleaseNote.png|alt=Release Note]]
+![Release Note](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/ReleaseNote.png)
 
 Hovering the mouse in the piano roll will display the location and note in the toolbar. Hovering over a note will display which instrument it uses.
 
@@ -279,25 +279,25 @@ The effect panel can be opened by clicking the little triangle at the top-left o
 
 The volume tracks dictates how loud the current channel should play. This volume is combined with volume envelope by multiplication (50% volume track x 50% envelope volume = 25% total volume). It is much more efficient to use volume envelopes wherever possible and only use volume tracks to control the global volume of the song.
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/VolumeTrack.png|alt=Editing volume track]]
+![Editing volume track](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/VolumeTrack.png)
 
 Besides the volume, there also can only be 1 effect for each note. Left-clicking a note that does not currently have an effect will add the currently selected effect. Dragging up and down will change its value. Right-clicking removes the effect.
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/Effect.png|alt=Editing effect]]
+![Editing effect](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/Effect.png)
 
 ### Editing instrument envelopes
 Clicking on an envelope icon in the project explorer will open the envelope of that instrument in the piano roll. The length of the envelope can be changed by left-clicking (and potentially dragging) in the timeline of the piano roll. 
 Setting the length of an envelope to zero will disable it.
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditEnvelope.png|alt=Editing envelopes]]
+![Editing envelopes](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditEnvelope.png)
 
 The loop point of an envelope can be set by right-clicking in the timeline. Volume tracks are also allowed to have release envelopes. Release envelopes are played when a release note is encountered and terminates the loop by jumping to the release point. This is useful for fading out notes smoothly. The release point is set by right-dragging from the rightmost side of the envelope.
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditEnvelopeRelease.png|alt=Envelope with release]]
+![Envelope with release](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditEnvelopeRelease.png)
 
 ### Editing DPCM samples
 Clicking on the little icon next to the DPCM samples in the project explorer will open the piano roll in DPCM edition mode. 
 
-[[https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditDPCM.png|alt=Editing DPCM samples]]
+![Editing DPCM samples](https://github.com/BleuBleu/FamiStudio/blob/master/Wiki/EditDPCM.png)
 
 Clicking anywhere on a note that does not have a DPCM sample associated will prompt you to open a .DMC file. No DMC edition tool is provided, you can use FamiTracker, RJDMC or any other tool. DPCM samples are assumed to have unique names and 2 samples with the same name will be assume to be the same. Double-clicking on an existing sample edits its pitch and toggle loop. Note that only notes between C1 and D6 are allowed to have DPCM samples.
